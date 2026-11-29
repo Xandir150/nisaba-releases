@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated_at": "2026-11-29T17:14:07Z",
+  "updated_at": "2026-11-29T17:19:42Z",
   "desk": {
     "version": "0.3.10",
     "mac": {
@@ -20,11 +20,11 @@
     }
   },
   "keyserver": {
-    "version": "0.1.13",
+    "version": "0.1.14",
     "windows": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/keyserver-v0.1.13/Nisaba-Key-Server-Setup-0.1.13.exe",
-      "sha256": "6319ff7de44cc586275316d12ea8f8c9c5639ec82f26e0ddef2fc613727d061e",
-      "size": 6971905
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/keyserver-v0.1.14/Nisaba-Key-Server-Setup-0.1.14.exe",
+      "sha256": "5d354ff3f033206d5cf7e08b77541bb242b2a9e673da21a0a86ef06fb41bbc7c",
+      "size": 6970779
     }
   }
 }
