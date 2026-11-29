@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "updated_at": "2026-11-29T00:00:29Z",
+  "keyserver": {
+    "version": "0.1.5",
+    "windows": {
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/keyserver-v0.1.5/Nisaba-Key-Server-Setup-0.1.5.exe",
+      "sha256": "f132e3209437412d60b7bed4a9360e994aee5fc77446019adaf8ae296802f538",
+      "size": 4876756
+    }
+  }
+}
