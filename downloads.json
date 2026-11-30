@@ -1,23 +1,22 @@
 {
   "format": 1,
-  "updated_at": "2026-11-30T15:33:23Z",
+  "updated_at": "2026-11-30T15:45:18Z",
   "desk": {
-    "version": "0.3.21",
+    "version": "0.3.22",
     "mac": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.21/Nisaba-0.3.21-macos-universal.zip",
-      "sha256": "998571b240310e716169cf58d88cf37c99ae367ecd25100d427916340590e7e1",
-      "size": 53282818
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.22/Nisaba-0.3.22-macos-universal.zip",
+      "sha256": "e8325a513254fa158c86f4190e117e38cb7d5d6295291d2bc97682497fd8c24e",
+      "size": 53414615
     },
     "mac_dmg": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.21/Nisaba-0.3.21-macos-universal.dmg",
-      "sha256": "ea58d0f89b67552835531ab653695205df5f82508fc9799ba0ed9b31b2bcc758",
-      "size": 53294277
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.22/Nisaba-0.3.22-macos-universal.dmg",
+      "sha256": "6f0dd97a7dd5c00237a6f4f6affb6eed9e022d0045aa2438332d086b80de3b7a",
+      "size": 53424362
     },
     "windows": {
-      "version": "0.3.20",
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.20/Nisaba-0.3.20.exe",
-      "sha256": "5b0cc59ce5b7311303da33ec997fa00362c1c6b948592a57b9ec650ccaf333fb",
-      "size": 65285032
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.22/Nisaba-0.3.22.exe",
+      "sha256": "39648687937c4b5066190dd214384ff73bc378e21886ede83bea07d2d1a318eb",
+      "size": 65393064
     }
   },
   "keyserver": {
