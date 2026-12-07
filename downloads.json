@@ -1,27 +1,27 @@
 {
   "format": 1,
-  "updated_at": "2026-12-07T15:00:17Z",
+  "updated_at": "2026-12-07T17:05:14Z",
   "desk": {
-    "version": "0.3.25",
+    "version": "0.3.26",
     "mac": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.25/Nisaba-0.3.25-macos-universal.zip",
-      "sha256": "711bc845cecde07125214358cfcd34f2aa0d2625003897bd12ac63deb5f1e640",
-      "size": 53462342
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.26/Nisaba-0.3.26-macos-universal.zip",
+      "sha256": "0d36f0580214bfba509f2391932b93f58416d25f210ffeb6ba04e1a198faf414",
+      "size": 53479512
     },
     "mac_dmg": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.25/Nisaba-0.3.25-macos-universal.dmg",
-      "sha256": "5e88e293bf5084e5fde0dc51d0e3735ec08fb8f0256b7dd52926efaeb0d5523a",
-      "size": 53466243
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.26/Nisaba-0.3.26-macos-universal.dmg",
+      "sha256": "ab434d52744cdb29d27875e627272f55276cdf6e1543acabe827b318e70eadf0",
+      "size": 53485690
     },
     "windows": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.25/Nisaba-0.3.25-windows-x64.zip",
-      "sha256": "bdc9dd304030c5f98a08c8994e2c66f5b134bda2d0be623cdada3e05e65fae45",
-      "size": 25360000
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.26/Nisaba-0.3.26-windows-x64.zip",
+      "sha256": "9c9d9d35fbace2c6425c04bd116b896a3dd81a371bee36ea7f36427943ed1d1c",
+      "size": 25372366
     },
     "windows_exe": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.25/Nisaba-0.3.25.exe",
-      "sha256": "d02e737ad973eae3b9bf304c940499ec5b30f76d3be8ec6338764d83e81c13e8",
-      "size": 65466792
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.26/Nisaba-0.3.26.exe",
+      "sha256": "145bfd9f729f4b96946ff290a052241ceca6338fbc41fe9f5b2f08de852736f6",
+      "size": 65491368
     }
   },
   "keyserver": {
