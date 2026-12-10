@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated_at": "2026-12-10T09:42:21Z",
+  "updated_at": "2026-12-10T09:45:57Z",
   "desk": {
     "version": "0.3.28",
     "mac": {
@@ -27,16 +27,16 @@
     }
   },
   "keyserver": {
-    "version": "0.1.28",
+    "version": "0.1.29",
     "windows": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/keyserver-v0.1.28/Nisaba-Key-Server-Setup-0.1.28.zip",
-      "sha256": "98b99f5af58107b737de0b7b16308345036c4aadd3784948750ffc79d6c20066",
-      "size": 7095850
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/keyserver-v0.1.29/Nisaba-Key-Server-Setup-0.1.29.zip",
+      "sha256": "bc6f101dde320cb804ab2c5f00bd39dc1dec9d73c4161e5acd8ad6632b931d0b",
+      "size": 7096946
     },
     "windows_exe": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/keyserver-v0.1.28/Nisaba-Key-Server-Setup-0.1.28.exe",
-      "sha256": "3e27512d99c1942ff76ccc0ba39a752e06e6740672624193ef1c05db7e0c4b2d",
-      "size": 7121160
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/keyserver-v0.1.29/Nisaba-Key-Server-Setup-0.1.29.exe",
+      "sha256": "12210f2283cd5f8361c50df951e06736d7299f58cbc1eca6c46f70d308da5af6",
+      "size": 7122280
     }
   }
 }
