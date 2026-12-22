@@ -1,29 +1,27 @@
 {
   "format": 1,
-  "updated_at": "2026-12-22T09:00:28Z",
+  "updated_at": "2026-12-22T09:37:48Z",
   "desk": {
-    "version": "0.3.32",
+    "version": "0.3.33",
     "mac": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.32/Nisaba-0.3.32-macos-universal.zip",
-      "sha256": "698b97d4991ca4216040f31669407b151ceb1037fba5f2f9694057732a66cf6d",
-      "size": 57900652
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.33/Nisaba-0.3.33-macos-universal.zip",
+      "sha256": "f9319a8dc4b1b42d734dcb033a64cc6a44e5f65d3dab51ec1e42f8ecb9dfe16f",
+      "size": 57919579
     },
     "mac_dmg": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.32/Nisaba-0.3.32-macos-universal.dmg",
-      "sha256": "c40b048f1c0d84a55939dd8966fdcb3aef6dc40df3a97de60da861801ee73c51",
-      "size": 57898094
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.33/Nisaba-0.3.33-macos-universal.dmg",
+      "sha256": "fdc44d260d4b7d7185c42acb26a1b16906b69d593e2f88b92bac4d92107131f6",
+      "size": 57945122
     },
     "windows": {
-      "version": "0.3.31",
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.31/Nisaba-0.3.31-windows-x64.zip",
-      "sha256": "1a637cb21c5d976c38f5420c93c78dc28458cacf94f305faf3f17b2f65a0584a",
-      "size": 27641864
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.33/Nisaba-0.3.33-windows-x64.zip",
+      "sha256": "c184e260056ff7b2bc71c20fe6983f5aec28ea9af0cc0906203e82e28bf03536",
+      "size": 27658469
     },
     "windows_exe": {
-      "version": "0.3.31",
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.31/Nisaba-0.3.31.exe",
-      "sha256": "d745a845c6b61d8051fa9e3c4f6dc8a3893810a8893246e68bacaff47cc115ed",
-      "size": 70121896
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.33/Nisaba-0.3.33.exe",
+      "sha256": "e38b5333843898262db061a7f9ab5331219495cecbfb85a878a9c0364e7c65ff",
+      "size": 70150920
     }
   },
   "keyserver": {
