@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "updated_at": "2026-12-31T16:45:48Z",
+  "updated_at": "2026-12-31T17:44:35Z",
   "desk": {
-    "version": "0.3.35",
+    "version": "0.3.36",
     "mac": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.35/Nisaba-0.3.35-macos-universal.zip",
-      "sha256": "81f8f4cfbf5036020b79baf78e5bc8b754903caa77af4e61f5125ebbbabd1b7d",
-      "size": 57921913
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.36/Nisaba-0.3.36-macos-universal.zip",
+      "sha256": "fd592e06c2eaea1afa30b10dddc47de68467cccf43c1bad68a0cd6e77d8bb4b8",
+      "size": 57918485
     },
     "mac_dmg": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.35/Nisaba-0.3.35-macos-universal.dmg",
-      "sha256": "bd2cba497d1a396caca7ab7a4bbfd69f8127161e2798d917805bc52ba54e420f",
-      "size": 57946033
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.36/Nisaba-0.3.36-macos-universal.dmg",
+      "sha256": "48ee882560ee3ea041453add200dcf4e064c00005668c35d9fbefdeedd17be32",
+      "size": 57945327
     },
     "windows": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.35/Nisaba-0.3.35-windows-x64.zip",
-      "sha256": "9c61c4f0da95ec3d30d491c2e1525a4ef855b25e2d48a973979c0f2a021744ad",
-      "size": 27669923
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.36/Nisaba-0.3.36-windows-x64.zip",
+      "sha256": "058728234538c0a72ee35d34331725a35ce58f7fa3a8503fea337dd1ce2a55b4",
+      "size": 27666866
     },
     "windows_exe": {
-      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.35/Nisaba-0.3.35.exe",
-      "sha256": "31daad3e3529e47b711b1d09dfa53a7ff46f2171448c2f12cd9fd34937d8900e",
+      "url": "https://github.com/Xandir150/nisaba-releases/releases/download/desk-v0.3.36/Nisaba-0.3.36.exe",
+      "sha256": "a3b78a50c5d5f64ff84b2ddfcbecb34c3ca99b5d11c94be62d6755650e32006a",
       "size": 70172072
     }
   },
